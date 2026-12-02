@@ -6,7 +6,7 @@ buildscript {
     }
     dependencies {
         classpath 'com.android.tools.build:gradle:9.5.3'
-        classpath 'org.jetbrains.kotlin:kotlin-gradle-plugin:2.4.21'
+        classpath 'org.jetbrains.kotlin:kotlin-gradle-plugin:2.5.0'
         classpath "org.jetbrains.kotlin:kotlin-gradle-plugin:$kotlin_version"
         // kotlinx.serialization COMPILER plugin. The runtime json library alone
         // is not enough: without this classpath the @Serializable models get no
@@ -15,7 +15,7 @@ buildscript {
         // 2026-10-26: every capability getter rejected with INIT_FAILED).
         // Pinned to 2.4.21 to match the effective kotlin-gradle-plugin version
         // (duplicate classpath entries above resolve to the highest, 2.4.21).
-        classpath 'org.jetbrains.kotlin:kotlin-serialization:2.4.21'
+        classpath 'org.jetbrains.kotlin:kotlin-serialization:2.5.0'
     }
 }
 
