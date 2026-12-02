@@ -6,7 +6,7 @@ buildscript {
     }
     dependencies {
         classpath 'com.android.tools.build:gradle:9.5.3'
-        classpath 'org.jetbrains.kotlin:kotlin-gradle-plugin:2.4.21'
+        classpath 'org.jetbrains.kotlin:kotlin-gradle-plugin:2.5.0'
         classpath "org.jetbrains.kotlin:kotlin-gradle-plugin:$kotlin_version"
         // kotlinx.serialization COMPILER plugin. The runtime json library alone
         // is not enough: without this classpath the plugin id is unresolvable at
@@ -16,7 +16,7 @@ buildscript {
         // runtime with "Serializer for class '...' is not found".
         // Pinned to 2.4.21 to match the effective kotlin-gradle-plugin version
         // (duplicate classpath entries above resolve to the highest, 2.4.21).
-        classpath 'org.jetbrains.kotlin:kotlin-serialization:2.4.21'
+        classpath 'org.jetbrains.kotlin:kotlin-serialization:2.5.0'
     }
 }
 
