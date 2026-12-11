@@ -21,7 +21,7 @@ final class PrivacyScreenPluginTests: XCTestCase {
     // MARK: - Version
 
     func testPluginVersionMatchesPackageJson() {
-        XCTAssertEqual(PluginVersion.number, "8.1.1")
+        XCTAssertEqual(PluginVersion.number, "8.2.1")
     }
 
     // MARK: - Error codes
