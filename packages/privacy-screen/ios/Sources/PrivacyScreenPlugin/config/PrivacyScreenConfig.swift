@@ -79,17 +79,15 @@ public struct PrivacyScreenConfig {
             Self.defaultEnabled
         )
         // `color` accepts a hex string or `{ light: hex, dark: hex }`.
-        if let raw = plugin.getConfigValue(Keys.color) {
-            if let hex = raw as? String {
-                self.colorLight = hex
-                self.colorDark = hex
-            } else if let object = raw as? [String: Any] {
-                self.colorLight = object["light"] as? String
-                self.colorDark = object["dark"] as? String
-            } else {
-                self.colorLight = nil
-                self.colorDark = nil
-            }
+        // Uses the typed PluginConfig accessors: the untyped getConfigValue
+        // was deprecated on Capacitor 8 and removed on Capacitor 9, while
+        // getConfig() plus the typed accessors exist on both majors.
+        if let hex = config.getString(Keys.color) {
+            self.colorLight = hex
+            self.colorDark = hex
+        } else if let object = config.getObject(Keys.color) {
+            self.colorLight = object["light"] as? String
+            self.colorDark = object["dark"] as? String
         } else {
             self.colorLight = nil
             self.colorDark = nil
