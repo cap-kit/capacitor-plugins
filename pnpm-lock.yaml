@@ -246,17 +246,17 @@ importers:
         specifier: ^22.2.6
         version: 22.3.0(@angular/common@22.3.0(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2))(@angular/platform-browser@22.3.0(@angular/common@22.3.0(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)))(rxjs@7.8.2)
       '@capacitor/android':
-        specifier: ^8.6.2
-        version: 8.6.3(@capacitor/core@8.6.3)
+        specifier: ^9.0.0
+        version: 9.1.1(@capacitor/core@9.1.1)
       '@capacitor/cli':
-        specifier: ^8.6.2
-        version: 8.6.3(supports-color@8.1.1)
+        specifier: ^9.0.0
+        version: 9.1.1(supports-color@8.1.1)
       '@capacitor/core':
-        specifier: ^8.6.2
-        version: 8.6.3
+        specifier: ^9.0.0
+        version: 9.1.1
       '@capacitor/ios':
-        specifier: ^8.6.2
-        version: 8.6.3(@capacitor/core@8.6.3)
+        specifier: ^9.0.0
+        version: 9.1.1(@capacitor/core@9.1.1)
       '@ionic/angular':
         specifier: ^9.0.11
         version: 9.0.14(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2))(@angular/forms@22.3.0(@angular/common@22.3.0(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2))(@angular/platform-browser@22.3.0(@angular/common@22.3.0(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)))(rxjs@7.8.2))(@angular/router@22.3.0(@angular/common@22.3.0(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2))(@angular/platform-browser@22.3.0(@angular/common@22.3.0(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.3.0(@angular/compiler@22.3.0)(rxjs@7.8.2)))(rxjs@7.8.2))(rxjs@7.8.2)
@@ -319,17 +319,17 @@ importers:
   packages/biometrics:
     devDependencies:
       '@capacitor/android':
-        specifier: ^8.6.2
-        version: 8.6.3(@capacitor/core@8.6.3)
+        specifier: ^9.0.0
+        version: 9.1.1(@capacitor/core@9.1.1)
       '@capacitor/cli':
-        specifier: ^8.6.2
-        version: 8.6.3(supports-color@8.1.1)
+        specifier: ^9.0.0
+        version: 9.1.1(supports-color@8.1.1)
       '@capacitor/core':
-        specifier: ^8.6.2
-        version: 8.6.3
+        specifier: ^9.0.0
+        version: 9.1.1
       '@capacitor/ios':
-        specifier: ^8.6.2
-        version: 8.6.3(@capacitor/core@8.6.3)
+        specifier: ^9.0.0
+        version: 9.1.1(@capacitor/core@9.1.1)
       '@capkit/docgen':
         specifier: file:./../../local_lib/cap-kit-docgen-0.3.1.tgz
         version: '@cap-kit/docgen@file:local_lib/cap-kit-docgen-0.3.1.tgz'
@@ -373,17 +373,17 @@ importers:
   packages/device:
     devDependencies:
       '@capacitor/android':
-        specifier: ^8.6.2
-        version: 8.6.3(@capacitor/core@8.6.3)
+        specifier: ^9.0.0
+        version: 9.1.1(@capacitor/core@9.1.1)
       '@capacitor/cli':
-        specifier: ^8.6.2
-        version: 8.6.3(supports-color@8.1.1)
+        specifier: ^9.0.0
+        version: 9.1.1(supports-color@8.1.1)
       '@capacitor/core':
-        specifier: ^8.6.2
-        version: 8.6.3
+        specifier: ^9.0.0
+        version: 9.1.1
       '@capacitor/ios':
-        specifier: ^8.6.2
-        version: 8.6.3(@capacitor/core@8.6.3)
+        specifier: ^9.0.0
+        version: 9.1.1(@capacitor/core@9.1.1)
       '@capkit/docgen':
         specifier: file:./../../local_lib/cap-kit-docgen-0.3.1.tgz
         version: '@cap-kit/docgen@file:local_lib/cap-kit-docgen-0.3.1.tgz'
@@ -427,17 +427,17 @@ importers:
   packages/integrity:
     devDependencies:
       '@capacitor/android':
-        specifier: ^8.6.2
-        version: 8.6.3(@capacitor/core@8.6.3)
+        specifier: ^9.0.0
+        version: 9.1.1(@capacitor/core@9.1.1)
       '@capacitor/cli':
-        specifier: ^8.6.2
-        version: 8.6.3(supports-color@8.1.1)
+        specifier: ^9.0.0
+        version: 9.1.1(supports-color@8.1.1)
       '@capacitor/core':
-        specifier: ^8.6.2
-        version: 8.6.3
+        specifier: ^9.0.0
+        version: 9.1.1
       '@capacitor/ios':
-        specifier: ^8.6.2
-        version: 8.6.3(@capacitor/core@8.6.3)
+        specifier: ^9.0.0
+        version: 9.1.1(@capacitor/core@9.1.1)
       '@capkit/docgen':
         specifier: file:./../../local_lib/cap-kit-docgen-0.3.1.tgz
         version: '@cap-kit/docgen@file:local_lib/cap-kit-docgen-0.3.1.tgz'
@@ -481,17 +481,17 @@ importers:
   packages/local-network:
     devDependencies:
       '@capacitor/android':
-        specifier: ^8.6.2
-        version: 8.6.3(@capacitor/core@8.6.3)
+        specifier: ^9.0.0
+        version: 9.1.1(@capacitor/core@9.1.1)
       '@capacitor/cli':
-        specifier: ^8.6.2
-        version: 8.6.3(supports-color@8.1.1)
+        specifier: ^9.0.0
+        version: 9.1.1(supports-color@8.1.1)
       '@capacitor/core':
-        specifier: ^8.6.2
-        version: 8.6.3
+        specifier: ^9.0.0
+        version: 9.1.1
       '@capacitor/ios':
-        specifier: ^8.6.2
-        version: 8.6.3(@capacitor/core@8.6.3)
+        specifier: ^9.0.0
+        version: 9.1.1(@capacitor/core@9.1.1)
       '@capkit/docgen':
         specifier: file:./../../local_lib/cap-kit-docgen-0.3.1.tgz
         version: '@cap-kit/docgen@file:local_lib/cap-kit-docgen-0.3.1.tgz'
@@ -535,17 +535,17 @@ importers:
   packages/people:
     devDependencies:
       '@capacitor/android':
-        specifier: ^8.6.2
-        version: 8.6.3(@capacitor/core@8.6.3)
+        specifier: ^9.0.0
+        version: 9.1.1(@capacitor/core@9.1.1)
       '@capacitor/cli':
-        specifier: ^8.6.2
-        version: 8.6.3(supports-color@8.1.1)
+        specifier: ^9.0.0
+        version: 9.1.1(supports-color@8.1.1)
       '@capacitor/core':
-        specifier: ^8.6.2
-        version: 8.6.3
+        specifier: ^9.0.0
+        version: 9.1.1
       '@capacitor/ios':
-        specifier: ^8.6.2
-        version: 8.6.3(@capacitor/core@8.6.3)
+        specifier: ^9.0.0
+        version: 9.1.1(@capacitor/core@9.1.1)
       '@capkit/docgen':
         specifier: file:./../../local_lib/cap-kit-docgen-0.3.1.tgz
         version: '@cap-kit/docgen@file:local_lib/cap-kit-docgen-0.3.1.tgz'
@@ -589,17 +589,17 @@ importers:
   packages/privacy-screen:
     devDependencies:
       '@capacitor/android':
-        specifier: ^8.6.2
-        version: 8.6.3(@capacitor/core@8.6.3)
+        specifier: ^9.0.0
+        version: 9.1.1(@capacitor/core@9.1.1)
       '@capacitor/cli':
-        specifier: ^8.6.2
-        version: 8.6.3(supports-color@8.1.1)
+        specifier: ^9.0.0
+        version: 9.1.1(supports-color@8.1.1)
       '@capacitor/core':
-        specifier: ^8.6.2
-        version: 8.6.3
+        specifier: ^9.0.0
+        version: 9.1.1
       '@capacitor/ios':
-        specifier: ^8.6.2
-        version: 8.6.3(@capacitor/core@8.6.3)
+        specifier: ^9.0.0
+        version: 9.1.1(@capacitor/core@9.1.1)
       '@capkit/docgen':
         specifier: file:./../../local_lib/cap-kit-docgen-0.3.1.tgz
         version: '@cap-kit/docgen@file:local_lib/cap-kit-docgen-0.3.1.tgz'
@@ -643,17 +643,17 @@ importers:
   packages/rank:
     devDependencies:
       '@capacitor/android':
-        specifier: ^8.6.2
-        version: 8.6.3(@capacitor/core@8.6.3)
+        specifier: ^9.0.0
+        version: 9.1.1(@capacitor/core@9.1.1)
       '@capacitor/cli':
-        specifier: ^8.6.2
-        version: 8.6.3(supports-color@8.1.1)
+        specifier: ^9.0.0
+        version: 9.1.1(supports-color@8.1.1)
       '@capacitor/core':
-        specifier: ^8.6.2
-        version: 8.6.3
+        specifier: ^9.0.0
+        version: 9.1.1
       '@capacitor/ios':
-        specifier: ^8.6.2
-        version: 8.6.3(@capacitor/core@8.6.3)
+        specifier: ^9.0.0
+        version: 9.1.1(@capacitor/core@9.1.1)
       '@capkit/docgen':
         specifier: file:./../../local_lib/cap-kit-docgen-0.3.1.tgz
         version: '@cap-kit/docgen@file:local_lib/cap-kit-docgen-0.3.1.tgz'
@@ -697,17 +697,17 @@ importers:
   packages/redsys:
     devDependencies:
       '@capacitor/android':
-        specifier: ^8.6.2
-        version: 8.6.3(@capacitor/core@8.6.3)
+        specifier: ^9.0.0
+        version: 9.1.1(@capacitor/core@9.1.1)
       '@capacitor/cli':
-        specifier: ^8.6.2
-        version: 8.6.3(supports-color@8.1.1)
+        specifier: ^9.0.0
+        version: 9.1.1(supports-color@8.1.1)
       '@capacitor/core':
-        specifier: ^8.6.2
-        version: 8.6.3
+        specifier: ^9.0.0
+        version: 9.1.1
       '@capacitor/ios':
-        specifier: ^8.6.2
-        version: 8.6.3(@capacitor/core@8.6.3)
+        specifier: ^9.0.0
+        version: 9.1.1(@capacitor/core@9.1.1)
       '@capkit/docgen':
         specifier: file:./../../local_lib/cap-kit-docgen-0.3.1.tgz
         version: '@cap-kit/docgen@file:local_lib/cap-kit-docgen-0.3.1.tgz'
@@ -751,17 +751,17 @@ importers:
   packages/secure-storage:
     devDependencies:
       '@capacitor/android':
-        specifier: ^8.6.2
-        version: 8.6.3(@capacitor/core@8.6.3)
+        specifier: ^9.0.0
+        version: 9.1.1(@capacitor/core@9.1.1)
       '@capacitor/cli':
-        specifier: ^8.6.2
-        version: 8.6.3(supports-color@8.1.1)
+        specifier: ^9.0.0
+        version: 9.1.1(supports-color@8.1.1)
       '@capacitor/core':
-        specifier: ^8.6.2
-        version: 8.6.3
+        specifier: ^9.0.0
+        version: 9.1.1
       '@capacitor/ios':
-        specifier: ^8.5.3
-        version: 8.6.3(@capacitor/core@8.6.3)
+        specifier: ^9.0.0
+        version: 9.1.1(@capacitor/core@9.1.1)
       '@capkit/docgen':
         specifier: file:./../../local_lib/cap-kit-docgen-0.3.1.tgz
         version: '@cap-kit/docgen@file:local_lib/cap-kit-docgen-0.3.1.tgz'
@@ -808,17 +808,17 @@ importers:
   packages/settings:
     devDependencies:
       '@capacitor/android':
-        specifier: ^8.6.2
-        version: 8.6.3(@capacitor/core@8.6.3)
+        specifier: ^9.0.0
+        version: 9.1.1(@capacitor/core@9.1.1)
       '@capacitor/cli':
-        specifier: ^8.6.2
-        version: 8.6.3(supports-color@8.1.1)
+        specifier: ^9.0.0
+        version: 9.1.1(supports-color@8.1.1)
       '@capacitor/core':
-        specifier: ^8.6.2
-        version: 8.6.3
+        specifier: ^9.0.0
+        version: 9.1.1
       '@capacitor/ios':
-        specifier: ^8.6.2
-        version: 8.6.3(@capacitor/core@8.6.3)
+        specifier: ^9.0.0
+        version: 9.1.1(@capacitor/core@9.1.1)
       '@capkit/docgen':
         specifier: file:./../../local_lib/cap-kit-docgen-0.3.1.tgz
         version: '@cap-kit/docgen@file:local_lib/cap-kit-docgen-0.3.1.tgz'
@@ -866,17 +866,17 @@ importers:
         version: 0.83.2
     devDependencies:
       '@capacitor/android':
-        specifier: ^8.6.2
-        version: 8.6.3(@capacitor/core@8.6.3)
+        specifier: ^9.0.0
+        version: 9.1.1(@capacitor/core@9.1.1)
       '@capacitor/cli':
-        specifier: ^8.6.2
-        version: 8.6.3(supports-color@8.1.1)
+        specifier: ^9.0.0
+        version: 9.1.1(supports-color@8.1.1)
       '@capacitor/core':
-        specifier: ^8.6.2
-        version: 8.6.3
+        specifier: ^9.0.0
+        version: 9.1.1
       '@capacitor/ios':
-        specifier: ^8.6.2
-        version: 8.6.3(@capacitor/core@8.6.3)
+        specifier: ^9.0.0
+        version: 9.1.1(@capacitor/core@9.1.1)
       '@capkit/docgen':
         specifier: file:./../../local_lib/cap-kit-docgen-0.3.1.tgz
         version: '@cap-kit/docgen@file:local_lib/cap-kit-docgen-0.3.1.tgz'
@@ -933,17 +933,17 @@ importers:
         version: 18.2.0
     devDependencies:
       '@capacitor/android':
-        specifier: ^8.6.2
-        version: 8.6.3(@capacitor/core@8.6.3)
+        specifier: ^9.0.0
+        version: 9.1.1(@capacitor/core@9.1.1)
       '@capacitor/cli':
-        specifier: ^8.6.2
-        version: 8.6.3(supports-color@8.1.1)
+        specifier: ^9.0.0
+        version: 9.1.1(supports-color@8.1.1)
       '@capacitor/core':
-        specifier: ^8.6.2
-        version: 8.6.3
+        specifier: ^9.0.0
+        version: 9.1.1
       '@capacitor/ios':
-        specifier: ^8.6.2
-        version: 8.6.3(@capacitor/core@8.6.3)
+        specifier: ^9.0.0
+        version: 9.1.1(@capacitor/core@9.1.1)
       '@capkit/docgen':
         specifier: file:./../../local_lib/cap-kit-docgen-0.3.1.tgz
         version: '@cap-kit/docgen@file:local_lib/cap-kit-docgen-0.3.1.tgz'
@@ -1246,23 +1246,23 @@ packages:
     engines: {node: '>=24.0.0', pnpm: '>=11.0.0'}
     hasBin: true
 
-  '@capacitor/android@8.6.3':
-    resolution: {integrity: sha512-hTRLGYBUr7UoFSvn+1dnTwgPV7q0FgcTAVA6Y2i0wYzEkq3vR3oSaIs6ERO8WiqeIAupbbL74iG3OwM7BA1bcQ==}
+  '@capacitor/android@9.1.1':
+    resolution: {integrity: sha512-q98zm3KK97K9fpHewx4Tw4KW4G09/lS6cyYKepAHMfJ9vhgHDQ2nWJ2AjDxwH34zM4q110YuCvwNkO9Jw9J/OQ==}
     peerDependencies:
-      '@capacitor/core': ^8.6.0
+      '@capacitor/core': ^9.1.0
 
-  '@capacitor/cli@8.6.3':
-    resolution: {integrity: sha512-HBZ5mb9CNv5TzEW+vjB3aWKi7JIZRb7ExxsVaH/OLd19qXlarWxc2vUXAKtM6Zl2LmTb/rX8hN1q1BvwO7gb7w==}
-    engines: {node: '>=22.0.0'}
+  '@capacitor/cli@9.1.1':
+    resolution: {integrity: sha512-htpcn5//sO5sW3OjlGOVFm3OcKob4esJoAKtK54wNV2II7W/q/EUDRiCxDpZEUfaIFk/IaAebAR+9voqsZTPgA==}
+    engines: {node: '>=24.0.0'}
     hasBin: true
 
-  '@capacitor/core@8.6.3':
-    resolution: {integrity: sha512-WJ/DM2OTriEED5sI4jUyJU0NL3QJ/YenS2+SepW/nghMA5ixFJhm8NqGWdqDYYg+eRtJkjD8PcXtIxy4zTP0PA==}
+  '@capacitor/core@9.1.1':
+    resolution: {integrity: sha512-0gHa12oHr3CPG7MzzPY9psCKDJlcyCNNRE3PEJ7ZaiH+TZs9lZM8kve9p/sJM2YPGLSnOzCNUoCoJH2+JtZqzQ==}
 
-  '@capacitor/ios@8.6.3':
-    resolution: {integrity: sha512-6J51zrE2pjH5SuQJ7n8WfffDGKeK1N504cydhxiuY5R0gfndyIajnhmhPlyA6BYKXObVC3ylwXPBdwFiInGvTA==}
+  '@capacitor/ios@9.1.1':
+    resolution: {integrity: sha512-fg4ylRnk52MsxcHdwZrXqw8+TT1oULDXX+eowHIwu68aUahBuz+Wgj1WzM/T+SHc0k6gEsKMNBNLnyeZQ+F2xg==}
     peerDependencies:
-      '@capacitor/core': ^8.6.0
+      '@capacitor/core': ^9.1.0
 
   '@changesets/apply-release-plan@8.2.0':
     resolution: {integrity: sha512-ZtItaDXkswepcTn4U8smOs66iRvsIzqhTLAe3YmMA7rgmqr2DYsIFk83PZP8mbjGRtDQS8FQLskYwle17VLA7A==}
@@ -3579,6 +3579,11 @@ packages:
     resolution: {integrity: sha512-TQf59BsZnytt8GdJKLPfUZ54g/iaUL2OWDSFCCvMOhsHduDQxO8xC4PNeyIkVcA5KwL2phPSv0douC0fgWzmnA==}
     engines: {node: '>= 20'}
 
+  agent-cli-detector@0.1.8:
+    resolution: {integrity: sha512-o9iM2eTePg7zrZQNoC80Dgljvz53u6MT0EPeBshRKipEl2K3825mthxQCGsYkHob7pFZ/VCwKXMJJ5qa8Z44EA==}
+    engines: {node: '>=18.18'}
+    hasBin: true
+
   ajv-formats@3.0.1:
     resolution: {integrity: sha512-8iUql50EUR+uUcdRQ3HDqa6EVyo3docL8g5WJ3FNcWmu62IbkGUue/pEyLBW8VGKKucTPgqeks4fIU1DA4yowQ==}
     peerDependencies:
@@ -3969,6 +3974,7 @@ packages:
   dts-resolver@3.0.0:
     resolution: {integrity: sha512-1T1f+z+4tl9XD+m+0HBgWoL/nm0bOIffyWaUuUSBlFg/86IWvfx+wjNaO/ybU0AJzG9/Mi5hBUgGV6zCmWEN7Q==}
     engines: {node: ^22.18.0 || >=24.0.0}
+    deprecated: 'Deprecated: oxc-resolver now has a built-in .d.ts resolver. Use ResolverFactory#resolveDtsSync from oxc-resolver >= 11.25.0 instead. See https://github.com/sxzz/dts-resolver#migration'
     peerDependencies:
       oxc-resolver: '>=11.0.0'
     peerDependenciesMeta:
@@ -6258,15 +6264,16 @@ snapshots:
       minimist: 1.2.8
       typescript: 6.0.3
 
-  '@capacitor/android@8.6.3(@capacitor/core@8.6.3)':
+  '@capacitor/android@9.1.1(@capacitor/core@9.1.1)':
     dependencies:
-      '@capacitor/core': 8.6.3
+      '@capacitor/core': 9.1.1
 
-  '@capacitor/cli@8.6.3(supports-color@8.1.1)':
+  '@capacitor/cli@9.1.1(supports-color@8.1.1)':
     dependencies:
       '@ionic/cli-framework-output': 2.2.8(supports-color@8.1.1)
       '@ionic/utils-subprocess': 3.0.1(supports-color@8.1.1)
       '@ionic/utils-terminal': 2.3.5(supports-color@8.1.1)
+      agent-cli-detector: 0.1.8
       commander: 12.1.0
       debug: 4.4.3(supports-color@8.1.1)
       env-paths: 2.2.1
@@ -6285,13 +6292,13 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@capacitor/core@8.6.3':
+  '@capacitor/core@9.1.1':
     dependencies:
       tslib: 2.9.1
 
-  '@capacitor/ios@8.6.3(@capacitor/core@8.6.3)':
+  '@capacitor/ios@9.1.1(@capacitor/core@9.1.1)':
     dependencies:
-      '@capacitor/core': 8.6.3
+      '@capacitor/core': 9.1.1
 
   '@changesets/apply-release-plan@8.2.0':
     dependencies:
@@ -8100,6 +8107,8 @@ snapshots:
   agent-base@7.1.4: {}
 
   agent-base@9.0.0: {}
+
+  agent-cli-detector@0.1.8: {}
 
   ajv-formats@3.0.1:
     dependencies:
