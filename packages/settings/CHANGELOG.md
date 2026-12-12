@@ -1,5 +1,11 @@
 # @cap-kit/settings
 
+## 8.2.2
+
+### Patch Changes
+
+- 42a1a0a: chore: Align Capacitor peer range and development toolchain with the latest stable releases
+
 ## 8.2.1
 
 ### Patch Changes
