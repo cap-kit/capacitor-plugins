@@ -1,5 +1,11 @@
 # @cap-kit/secure-storage
 
+## 8.1.3
+
+### Patch Changes
+
+- 42a1a0a: chore: Align Capacitor peer range and development toolchain with the latest stable releases
+
 ## 8.1.2
 
 ### Patch Changes

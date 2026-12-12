@@ -10,7 +10,7 @@ import Foundation
 public enum PluginVersion {
     /**
       The semantic version string of the plugin.
-      Value synchronized from package.json: "8.1.2"
+      Value synchronized from package.json: "8.1.3"
      */
-    public static let number = "8.1.2"
+    public static let number = "8.1.3"
 }

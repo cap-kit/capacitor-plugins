@@ -1,5 +1,11 @@
 # @cap-kit/local-network
 
+## 8.0.1
+
+### Patch Changes
+
+- 42a1a0a: chore: Align Capacitor peer range and development toolchain with the latest stable releases
+
 ## 8.0.0
 
 ### Minor Changes
