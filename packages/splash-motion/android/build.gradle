@@ -1,25 +1,26 @@
 buildscript {
-    ext.kotlin_version = project.hasProperty("kotlin_version") ? project.property("kotlin_version") : '2.4.21'
+    ext.kotlin_version = project.hasProperty("kotlin_version") ? project.property("kotlin_version") : '2.5.0'
     repositories {
         google()
         mavenCentral()
     }
     dependencies {
         classpath 'com.android.tools.build:gradle:9.5.3'
-        classpath 'org.jetbrains.kotlin:kotlin-gradle-plugin:2.4.21'
+        classpath "org.jetbrains.kotlin:kotlin-gradle-plugin:$kotlin_version"
         // kotlinx.serialization COMPILER plugin. The runtime json library alone
         // is not enough: without this classpath the plugin id is unresolvable at
         // configure time ("Plugin with id 'org.jetbrains.kotlin.plugin.serialization'
         // not found"), and even with the id present the @Serializable models would
         // get no generated serializers and every toJSObject() call would fail at
         // runtime with "Serializer for class '...' is not found".
-        // Pinned to 2.4.21 to match the effective kotlin-gradle-plugin version.
-        classpath 'org.jetbrains.kotlin:kotlin-serialization:2.4.21'
+        // The version is inherited from kotlin_version so the compiler plugin
+        // always matches the Kotlin Gradle plugin declared above.
+        classpath "org.jetbrains.kotlin:kotlin-serialization:$kotlin_version"
     }
 }
 
 plugins {
-    id "org.jlleitschuh.gradle.ktlint" version "14.2.0" apply false
+    id "org.jlleitschuh.gradle.ktlint" version "15.0.1" apply false
 }
 
 ext {
