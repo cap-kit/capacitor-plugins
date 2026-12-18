@@ -862,8 +862,8 @@ importers:
   packages/splash-motion:
     dependencies:
       '@lottiefiles/dotlottie-web':
-        specifier: ^0.83.2
-        version: 0.83.2
+        specifier: ^0.84.0
+        version: 0.84.0
     devDependencies:
       '@capacitor/android':
         specifier: ^8.7.1
@@ -1965,8 +1965,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@lottiefiles/dotlottie-web@0.83.2':
-    resolution: {integrity: sha512-MMI4RVcFtB5Vjv9mwbP8oWsSqy4N7GO2P+jwHVLo4GjbYAdR4Z7seK3rR7YefpcfayWrsQogaORMBzv6YFWntQ==}
+  '@lottiefiles/dotlottie-web@0.84.0':
+    resolution: {integrity: sha512-SpJjhGKDuyNPlJynkwos7pnjqTO7qONLVuHFWAUm7VQ33M8RUQins7PMxEcsCoeFUFuPWhiQ5Aqca+hliDh6bg==}
     engines: {node: '>=18.17.0', npm: '>=9.5.0'}
 
   '@manypkg/find-root@3.1.0':
@@ -7172,7 +7172,7 @@ snapshots:
   '@lmdb/lmdb-win32-x64@3.5.9':
     optional: true
 
-  '@lottiefiles/dotlottie-web@0.83.2': {}
+  '@lottiefiles/dotlottie-web@0.84.0': {}
 
   '@manypkg/find-root@3.1.0':
     dependencies:
