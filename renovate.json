@@ -5,7 +5,9 @@
     "schedule:earlyMondays",
     ":preserveSemverRanges"
   ],
-  "dependencyDashboard": true,
+  "dependencyDashboard": {
+    "enabled": true
+  },
   "labels": ["dependencies"],
   "lockFileMaintenance": {
     "enabled": true,
