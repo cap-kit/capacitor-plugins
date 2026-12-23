@@ -272,13 +272,13 @@ importers:
     devDependencies:
       '@analogjs/vite-plugin-angular':
         specifier: 3.2.0
-        version: 3.2.0(@angular/build@22.3.2(@angular/compiler-cli@22.3.4(@angular/compiler@22.3.4)(typescript@6.0.3))(@angular/compiler@22.3.4)(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2))(@angular/platform-browser@22.3.4(@angular/common@22.3.4(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)))(@types/node@26.6.12)(jiti@2.7.0)(oxc-resolver@11.25.0)(postcss@8.5.35)(rollup@4.71.1)(supports-color@8.1.1)(tslib@2.9.1)(tsx@4.23.16)(typescript@6.0.3)(vitest@5.1.2(@types/node@26.6.12)(jsdom@31.3.0(@noble/hashes@1.8.2))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2)(tsx@4.23.16)(yaml@2.9.1)))(yaml@2.9.1))(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2)(tsx@4.23.16)(yaml@2.9.1))
+        version: 3.2.0(@angular/build@22.3.2(@angular/compiler-cli@22.3.4(@angular/compiler@22.3.4)(typescript@6.0.3))(@angular/compiler@22.3.4)(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2))(@angular/platform-browser@22.3.4(@angular/common@22.3.4(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)))(@types/node@26.6.12)(jiti@2.7.0)(oxc-resolver@11.25.0)(postcss@8.5.35)(supports-color@8.1.1)(tslib@2.9.1)(tsx@4.23.16)(typescript@6.0.3)(vitest@5.1.2(@types/node@26.6.12)(jsdom@31.3.0(@noble/hashes@1.8.2))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2)(tsx@4.23.16)(yaml@2.9.1)))(yaml@2.9.1))(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2)(tsx@4.23.16)(yaml@2.9.1))
       '@analogjs/vitest-angular':
         specifier: 3.2.0
-        version: 3.2.0(d7b1a97873ea2e0978d1fe72cbd5f6bd)
+        version: 3.2.0(f0f27e5f8010197425125ac9ba8a1541)
       '@angular/build':
         specifier: ^22.3.1
-        version: 22.3.2(@angular/compiler-cli@22.3.4(@angular/compiler@22.3.4)(typescript@6.0.3))(@angular/compiler@22.3.4)(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2))(@angular/platform-browser@22.3.4(@angular/common@22.3.4(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)))(@types/node@26.6.12)(jiti@2.7.0)(oxc-resolver@11.25.0)(postcss@8.5.35)(rollup@4.71.1)(supports-color@8.1.1)(tslib@2.9.1)(tsx@4.23.16)(typescript@6.0.3)(vitest@5.1.2(@types/node@26.6.12)(jsdom@31.3.0(@noble/hashes@1.8.2))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2)(tsx@4.23.16)(yaml@2.9.1)))(yaml@2.9.1)
+        version: 22.3.2(@angular/compiler-cli@22.3.4(@angular/compiler@22.3.4)(typescript@6.0.3))(@angular/compiler@22.3.4)(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2))(@angular/platform-browser@22.3.4(@angular/common@22.3.4(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)))(@types/node@26.6.12)(jiti@2.7.0)(oxc-resolver@11.25.0)(postcss@8.5.35)(supports-color@8.1.1)(tslib@2.9.1)(tsx@4.23.16)(typescript@6.0.3)(vitest@5.1.2(@types/node@26.6.12)(jsdom@31.3.0(@noble/hashes@1.8.2))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2)(tsx@4.23.16)(yaml@2.9.1)))(yaml@2.9.1)
       '@angular/cli':
         specifier: ^22.3.1
         version: 22.3.2(@types/node@26.6.12)(chokidar@6.0.0)
@@ -358,8 +358,8 @@ importers:
         specifier: ^6.1.4
         version: 6.1.5
       rollup:
-        specifier: ^4.68.3
-        version: 4.71.1
+        specifier: ^5.0.0
+        version: 5.2.0
       swiftlint:
         specifier: ^2.0.0
         version: 2.0.0(supports-color@8.1.1)(typescript@6.0.3)
@@ -412,8 +412,8 @@ importers:
         specifier: ^6.1.4
         version: 6.1.5
       rollup:
-        specifier: ^4.68.3
-        version: 4.71.1
+        specifier: ^5.0.0
+        version: 5.2.0
       swiftlint:
         specifier: ^2.0.0
         version: 2.0.0(supports-color@8.1.1)(typescript@6.0.3)
@@ -466,8 +466,8 @@ importers:
         specifier: ^6.1.4
         version: 6.1.5
       rollup:
-        specifier: ^4.68.3
-        version: 4.71.1
+        specifier: ^5.0.0
+        version: 5.2.0
       swiftlint:
         specifier: ^2.0.0
         version: 2.0.0(supports-color@8.1.1)(typescript@6.0.3)
@@ -520,8 +520,8 @@ importers:
         specifier: ^6.1.4
         version: 6.1.5
       rollup:
-        specifier: ^4.68.3
-        version: 4.71.1
+        specifier: ^5.0.0
+        version: 5.2.0
       swiftlint:
         specifier: ^2.0.0
         version: 2.0.0(supports-color@8.1.1)(typescript@6.0.3)
@@ -574,8 +574,8 @@ importers:
         specifier: ^6.1.4
         version: 6.1.5
       rollup:
-        specifier: ^4.68.3
-        version: 4.71.1
+        specifier: ^5.0.0
+        version: 5.2.0
       swiftlint:
         specifier: ^2.0.0
         version: 2.0.0(supports-color@8.1.1)(typescript@6.0.3)
@@ -628,8 +628,8 @@ importers:
         specifier: ^6.1.4
         version: 6.1.5
       rollup:
-        specifier: ^4.68.3
-        version: 4.71.1
+        specifier: ^5.0.0
+        version: 5.2.0
       swiftlint:
         specifier: ^2.0.0
         version: 2.0.0(supports-color@8.1.1)(typescript@6.0.3)
@@ -682,8 +682,8 @@ importers:
         specifier: ^6.1.4
         version: 6.1.5
       rollup:
-        specifier: ^4.68.3
-        version: 4.71.1
+        specifier: ^5.0.0
+        version: 5.2.0
       swiftlint:
         specifier: ^2.0.0
         version: 2.0.0(supports-color@8.1.1)(typescript@6.0.3)
@@ -736,8 +736,8 @@ importers:
         specifier: ^6.1.4
         version: 6.1.5
       rollup:
-        specifier: ^4.68.3
-        version: 4.71.1
+        specifier: ^5.0.0
+        version: 5.2.0
       swiftlint:
         specifier: ^2.0.0
         version: 2.0.0(supports-color@8.1.1)(typescript@6.0.3)
@@ -790,8 +790,8 @@ importers:
         specifier: ^6.1.4
         version: 6.1.5
       rollup:
-        specifier: ^4.68.3
-        version: 4.71.1
+        specifier: ^5.0.0
+        version: 5.2.0
       swiftlint:
         specifier: ^2.0.0
         version: 2.0.0(supports-color@8.1.1)(typescript@6.0.3)
@@ -847,8 +847,8 @@ importers:
         specifier: ^6.1.4
         version: 6.1.5
       rollup:
-        specifier: ^4.68.3
-        version: 4.71.1
+        specifier: ^5.0.0
+        version: 5.2.0
       swiftlint:
         specifier: ^2.0.0
         version: 2.0.0(supports-color@8.1.1)(typescript@6.0.3)
@@ -911,8 +911,8 @@ importers:
         specifier: ^6.1.4
         version: 6.1.5
       rollup:
-        specifier: ^4.68.3
-        version: 4.71.1
+        specifier: ^5.0.0
+        version: 5.2.0
       swiftlint:
         specifier: ^2.0.0
         version: 2.0.0(supports-color@8.1.1)(typescript@6.0.3)
@@ -978,8 +978,8 @@ importers:
         specifier: ^6.1.4
         version: 6.1.5
       rollup:
-        specifier: ^4.68.3
-        version: 4.71.1
+        specifier: ^5.0.0
+        version: 5.2.0
       swiftlint:
         specifier: ^2.0.0
         version: 2.0.0(supports-color@8.1.1)(typescript@6.0.3)
@@ -3050,18 +3050,18 @@ packages:
   '@rolldown/pluginutils@1.1.2':
     resolution: {integrity: sha512-9r1cDtD0TxNBF9lVoW3Xj29xy+K+6581w4SN++wpqCDp+PG7i6hL1iU6H3pxy0ULkApALahn4s8uvN/AsKAIWA==}
 
-  '@rollup/rollup-android-arm-eabi@4.71.1':
-    resolution: {integrity: sha512-fjrqCsxCK3mDnavo+hryrEbNpQFq2OzxPdYRPbJMnZ6462VKyv2Y+z8fWh/CZq+ET/vFmluDCRn8qkxt3ZpPUQ==}
+  '@rollup/rollup-android-arm-eabi@5.2.0':
+    resolution: {integrity: sha512-HC6ZVPZKGPOVg2R0URAvVrZFq7KErLuHmcaWt5v89pnyonXGUg5H4ayPC4CtHif+a/Mf7Wx/R1mp62pRxyTOyg==}
     cpu: [arm]
     os: [android]
 
-  '@rollup/rollup-android-arm64@4.71.1':
-    resolution: {integrity: sha512-iKhyIycmVFTY0brmT7Ht/LzO4yUQQdKowWI7CXpjGXX4RmD7NpifO158LbEneDuOKVnjXCxbBahuNV/CG+oAdg==}
+  '@rollup/rollup-android-arm64@5.2.0':
+    resolution: {integrity: sha512-NIoB6gREtN+usnwyKMHZxVKe7pltY+A/1OCttFkXLilFTCNd/uBHZnpP0D1wDaYSfeJ5xHbFuZiEYDgwWIiXVg==}
     cpu: [arm64]
     os: [android]
 
-  '@rollup/rollup-android-x64@4.71.1':
-    resolution: {integrity: sha512-73+KsBIRg5Q7C8G88LV4kyj5ZNKBa7iUim2/GwcsH3rCUIlDQSORU9DfPvjx2NZhVB1fQBoTxrVOUigS3jcjiQ==}
+  '@rollup/rollup-android-x64@5.2.0':
+    resolution: {integrity: sha512-hMwBe0xIJJOG5tOxdfbVyQ/mON2+OEZYnD3q6/1B+BXj0Y3qvAebL8sm02a/WM30GEuGM/5gIOpHPXFNtJq+Qw==}
     cpu: [x64]
     os: [android]
 
@@ -3070,8 +3070,8 @@ packages:
     cpu: [arm64]
     os: [darwin]
 
-  '@rollup/rollup-darwin-arm64@4.71.1':
-    resolution: {integrity: sha512-FHyAoBKingANmbD/b0Wjq9MxK4oy3x2j/0ewMthgyG06A44gb7h+BZIVw34hmSvlJdmjxYUWgHfqYSSzw6fqRQ==}
+  '@rollup/rollup-darwin-arm64@5.2.0':
+    resolution: {integrity: sha512-RLRALh+q1oY/cF2LAPu3PndlUYIA0YuKV/whec9myswtiJa3Sx6g67m0+9K7cuXQp67R+owiCHQKgF/iBT2+aQ==}
     cpu: [arm64]
     os: [darwin]
 
@@ -3080,29 +3080,29 @@ packages:
     cpu: [x64]
     os: [darwin]
 
-  '@rollup/rollup-darwin-x64@4.71.1':
-    resolution: {integrity: sha512-wliuy7lnWh/x108qibnsa/5uRLKSFUhglV9AKMl8yHCzTpINbj95QjfJXSzsWhrTQQj8mA82lBRukQazRxv3mA==}
+  '@rollup/rollup-darwin-x64@5.2.0':
+    resolution: {integrity: sha512-O9/W4FFSYoierg9MDxTd3RzlBKGes0PZ2y8B3cQwqpy7X9y4FVMBJ9oawo3u7bagehFxpLMAGeLowuuIQI5TrA==}
     cpu: [x64]
     os: [darwin]
 
-  '@rollup/rollup-freebsd-arm64@4.71.1':
-    resolution: {integrity: sha512-/xJZcBAzP+H60LJ4OjZDvsGUoPsDvGgLsabetXTxyiE7uyPSFEM58A0wCQVIWCBL3093xqQ3WQ+m0tVl4PvdrA==}
+  '@rollup/rollup-freebsd-arm64@5.2.0':
+    resolution: {integrity: sha512-EmQaevI+KICHkSNdR7uhifwrbA5r/RjX+jenOZI4dEwxzb8uZjhy3oOsQH/3+LOduPoR8w6kFIFA4MjqrjXLYg==}
     cpu: [arm64]
     os: [freebsd]
 
-  '@rollup/rollup-freebsd-x64@4.71.1':
-    resolution: {integrity: sha512-NteDe2ZJQTNr9zGYnHn/RleLshjjlMp0/aaz9T7PTAl3KnDRx42iSXWqRZrDwJds05y9W3XnaqDii8sox/GAVQ==}
+  '@rollup/rollup-freebsd-x64@5.2.0':
+    resolution: {integrity: sha512-/mKvMGSrHWBbx7CTItJoZ9/CJmzPkH5O+dpC4bZ0gKIvZ2gOaQUuCpciXAoSPe+Ym517m7YS1WPRC7rztzUrGA==}
     cpu: [x64]
     os: [freebsd]
 
-  '@rollup/rollup-linux-arm-gnueabihf@4.71.1':
-    resolution: {integrity: sha512-b3Ac6ceH7MONNLygO0hFACEfm+t4hfquu3Qo9i+Bq34l0Gg1zffBdcut639wx4UhISLnzr+wAN3BmmsWSJcYXw==}
+  '@rollup/rollup-linux-arm-gnueabihf@5.2.0':
+    resolution: {integrity: sha512-65Ay9qsZitq+anntMVVKX5tr/EwUkx52UO5TPRDDDGUa9L97x1C+tiq0h7G/HGCseQ3RbJTmg0glfW/5oiuudQ==}
     cpu: [arm]
     os: [linux]
     libc: [glibc]
 
-  '@rollup/rollup-linux-arm-musleabihf@4.71.1':
-    resolution: {integrity: sha512-ehe7bdOI3lF+t0A1MBfKmfJeB1MsA/+iu7NIGwijFRxfXHD018sfnpTSczhlejfeD5gor40jmgxveBdoaXxL4w==}
+  '@rollup/rollup-linux-arm-musleabihf@5.2.0':
+    resolution: {integrity: sha512-Of4Z8b+GRjyCD1AGQmqvbU9prj7a7cc49mV5e8Iv93d77hu38zabNOg/tBc3COSpaBBMnugZTfrKJILflZBTHw==}
     cpu: [arm]
     os: [linux]
     libc: [musl]
@@ -3113,8 +3113,8 @@ packages:
     os: [linux]
     libc: [glibc]
 
-  '@rollup/rollup-linux-arm64-gnu@4.71.1':
-    resolution: {integrity: sha512-6Iwen4xKerrzWHUwwyxIERx8YiPce3KXD0buLNrhyx+ErEFBXS7B/c3sMA5q6C2LBy+Qh3G7SgN7wbWgN5QiOQ==}
+  '@rollup/rollup-linux-arm64-gnu@5.2.0':
+    resolution: {integrity: sha512-paBRf1BftKpMjZvR8/8vfFoVPdpqndN74AQGzh9nCV3P1VuJvwoF6rq3Y+KInBaV/DGxwKmg4CHH7cjxZ5sWvA==}
     cpu: [arm64]
     os: [linux]
     libc: [glibc]
@@ -3125,50 +3125,50 @@ packages:
     os: [linux]
     libc: [musl]
 
-  '@rollup/rollup-linux-arm64-musl@4.71.1':
-    resolution: {integrity: sha512-NA+pAfbiFwYlME7qE/BHKWht7/y3wCxpkwSmiJ5OW2+Ofux2hY0smWbSye42Dby8CggXHIDzghUfcI3cvjtSbg==}
+  '@rollup/rollup-linux-arm64-musl@5.2.0':
+    resolution: {integrity: sha512-zY8C3wIQCT8kj/SIzbn3jJ7imLYN1m2rV49q63uufNiuGKYsiAbV7ajjlGtd2c8/xWKe8xzWf3k0ofO3ICWiSQ==}
     cpu: [arm64]
     os: [linux]
     libc: [musl]
 
-  '@rollup/rollup-linux-loong64-gnu@4.71.1':
-    resolution: {integrity: sha512-uJxkfNn9TprNzxdvn1E/0oaYzpAkeu9EfIGK6wsAiZj13Xc0neV3/pyBfGkXfF/Ay+le7qBjfhSMVk/V15X9Xw==}
+  '@rollup/rollup-linux-loong64-gnu@5.2.0':
+    resolution: {integrity: sha512-Nq+/9o0wiR8/wln6tME6J5WVQgANN8TTkoIUBTiwJ1PeJtYpFZx2LXZ3dAJP+F1JccZdICRWYu8rdsDU6tz2cA==}
     cpu: [loong64]
     os: [linux]
     libc: [glibc]
 
-  '@rollup/rollup-linux-loong64-musl@4.71.1':
-    resolution: {integrity: sha512-Tzs+MKtKCwKcHLw1Sd3iRJxK3Lb2dqjbkhA2BPvTjph/UvRBhUwqOjo3hzLxT7j2gh87f1G72JGP0kD6x4KH6w==}
+  '@rollup/rollup-linux-loong64-musl@5.2.0':
+    resolution: {integrity: sha512-x7ldcZjY7DLgUJGBPTrpZQ1o3uYASljUrUV8vXNfx8BEyD9OxoUL9iYNEQ0ZN1ZKLS42AvQRbVCi7uZ2WxrB8Q==}
     cpu: [loong64]
     os: [linux]
     libc: [musl]
 
-  '@rollup/rollup-linux-ppc64-gnu@4.71.1':
-    resolution: {integrity: sha512-b8RrQWKF917qd6tiViqEiIJcEEKHKEoHhaErAwgCdyifYRmAZLG/FWyYGyTas0h6Q1lrU1OuSXqQLL1AzY544g==}
+  '@rollup/rollup-linux-ppc64-gnu@5.2.0':
+    resolution: {integrity: sha512-NuQfpwYAgxR1LqoVcbypv0YozVrkqQdUm0sp1itwz8fOnCgqBuIloz6x1yhMakiEJkY3Ag3zk5hZP0X2gVz+Pg==}
     cpu: [ppc64]
     os: [linux]
     libc: [glibc]
 
-  '@rollup/rollup-linux-ppc64-musl@4.71.1':
-    resolution: {integrity: sha512-VVndaQZhb1ZSOuh/GeHqyRVJJ+ThYkLfY+drKgOuN6cMo1HTBcbLp5o5QiOXcIA87OpcHqqSLJjhOwKXaDSPVw==}
+  '@rollup/rollup-linux-ppc64-musl@5.2.0':
+    resolution: {integrity: sha512-VutRfsYpJIuTEGUUCUJhTKuXP2J7/2VaNTYZLPXBVkKAIz1iAeqHJC00Inth6oCX8S+sbt+9Ay4qsYyQhHp9Iw==}
     cpu: [ppc64]
     os: [linux]
     libc: [musl]
 
-  '@rollup/rollup-linux-riscv64-gnu@4.71.1':
-    resolution: {integrity: sha512-LehnrnI6x2L3afZPZltECU5TBDLR8SDqJ9HcgC2C9dsdDUZsaQUhcMiihSt0c13NLSmhStgA7ENT/jn1nMG8Kw==}
+  '@rollup/rollup-linux-riscv64-gnu@5.2.0':
+    resolution: {integrity: sha512-aZ/MlxFaQTRtCARl6PSKgwMzdLASIJp42Unx5H/xRZEx0Jho7w6RECU0gJSctdF+IAX4kPPVLjgBjh3Kbme8kQ==}
     cpu: [riscv64]
     os: [linux]
     libc: [glibc]
 
-  '@rollup/rollup-linux-riscv64-musl@4.71.1':
-    resolution: {integrity: sha512-20fj2AMKQkY20lD4aS12UndiHHAoruJLRPzeGWAOjXWC7OAMNpXkC3Q1bX9vc2KaoHY7z9URHY0lahp5PEGBTg==}
+  '@rollup/rollup-linux-riscv64-musl@5.2.0':
+    resolution: {integrity: sha512-E2lMz357jk01cjysDHhnLZzR2R1lP1Ki0Q1VCOu8GtQhfDIseZ1PXjKegdAl3SkyXxI8BgM2cZw0lsS3WtByRg==}
     cpu: [riscv64]
     os: [linux]
     libc: [musl]
 
-  '@rollup/rollup-linux-s390x-gnu@4.71.1':
-    resolution: {integrity: sha512-HyuWTKxamkXkIsl3tubGd+lrxr3popiJ3v96hYBCHLPTbwGymjVD4d/TC5I6K61R9nxX74L92heFu0lub0s6uA==}
+  '@rollup/rollup-linux-s390x-gnu@5.2.0':
+    resolution: {integrity: sha512-O1mIu/S3ioSMBBnnFkBI1L3z17MrkqyVphUTYCvQZzQNT+842BHcS51aXgkcNaI6MbJQa474PCfAkzQ5tsecjw==}
     cpu: [s390x]
     os: [linux]
     libc: [glibc]
@@ -3179,8 +3179,8 @@ packages:
     os: [linux]
     libc: [glibc]
 
-  '@rollup/rollup-linux-x64-gnu@4.71.1':
-    resolution: {integrity: sha512-fY3Xg/5OXMbBVGsVkXfHE5qrVeKOFX02+VXhrU0mYXO2583c4cXYaXYpFLuhNFmuXt2xjff074Vwptb3SrojVg==}
+  '@rollup/rollup-linux-x64-gnu@5.2.0':
+    resolution: {integrity: sha512-sMU7GlbBlVMt0qEkBeH7MoseSvXeAkUUB7A07XnpeMNmEZVkdC9/c/nZSR4GPSOzBf7Jytnd+hC4JF/kmzZvow==}
     cpu: [x64]
     os: [linux]
     libc: [glibc]
@@ -3191,19 +3191,19 @@ packages:
     os: [linux]
     libc: [musl]
 
-  '@rollup/rollup-linux-x64-musl@4.71.1':
-    resolution: {integrity: sha512-XnU6zgMUGg/Wz17ByU7nvBv2ZZ+ckf4dbjlNHf6VoQGOq/B3/w27KOCE9tAHNdnmV79YnfNpxQc1f8bq34k3Ow==}
+  '@rollup/rollup-linux-x64-musl@5.2.0':
+    resolution: {integrity: sha512-sbVVQMRC2vsQUgP4cI0+b5GAjnWAcXZX3yKVkhryRF/NlRWW33xiQMw9af2MqD/twqbMBEwdfKEiqSKDTeqA5Q==}
     cpu: [x64]
     os: [linux]
     libc: [musl]
 
-  '@rollup/rollup-openbsd-x64@4.71.1':
-    resolution: {integrity: sha512-zXNu7ZFZpjvGblDH2urAm9Ued6wgY7lULgJ6iQQXljIuT96MkR7aouORtKhq873VWoNwzEMfIA3l2aD9fKSJPQ==}
+  '@rollup/rollup-openbsd-x64@5.2.0':
+    resolution: {integrity: sha512-EHrcJ99WkPJrzXzslxNNbAwdME84XtJijfJk0XsmLiyi5Fwu93ANybV4EY77j5/V6v5DeQQ9zXiaeizuS2i8JA==}
     cpu: [x64]
     os: [openbsd]
 
-  '@rollup/rollup-openharmony-arm64@4.71.1':
-    resolution: {integrity: sha512-qOCv9tnXy1SMLkojF1h4hLTZB02CorS3mKzN+a7/q5g7iqZBdVTXzlDk/6yPzvJdaMmamRGLnc+O5kx9ulmcPQ==}
+  '@rollup/rollup-openharmony-arm64@5.2.0':
+    resolution: {integrity: sha512-qLQQ9PCSyhUPh/4enkkuFtUr22gOmkVCi+XZmclCMDUW9okqJEnvYKiDpKJujwC6tJcwjudd99/K7oUdW8d4dA==}
     cpu: [arm64]
     os: [openharmony]
 
@@ -3212,18 +3212,18 @@ packages:
     cpu: [arm64]
     os: [win32]
 
-  '@rollup/rollup-win32-arm64-msvc@4.71.1':
-    resolution: {integrity: sha512-VDXSfAHbFtFCVAUSxktlj5fjQEjoEfyp4+waR1t/AGV71hJrm/EFT2q2GwExhS7MZ7nFljMPZnld/WBTKBXePQ==}
+  '@rollup/rollup-win32-arm64-msvc@5.2.0':
+    resolution: {integrity: sha512-5nVrfx/60yK0Y0O2FpW6lsdBsEObTn1SZc07Dt/2hmZh9Mr/QxE0ZCOXTzctWeSwVSrqZmBTd9QiCu21dnvFdQ==}
     cpu: [arm64]
     os: [win32]
 
-  '@rollup/rollup-win32-ia32-msvc@4.71.1':
-    resolution: {integrity: sha512-auU34+gvKT+xKM3Z82q3wpBgQwVsD+XGKt7A66tuLZ126vcmrEDHEKK8ml3OOTGai9bnuqcg8z2jngv9e9nSHw==}
+  '@rollup/rollup-win32-ia32-msvc@5.2.0':
+    resolution: {integrity: sha512-5wA3S7E2Th1HrHW7O5SQ9QnTzv9LIHBN4nEtErchrolqYxFtZ1+5LRBOIPdXhCtjPzuviG/zR+pDomaJFTg0ag==}
     cpu: [ia32]
     os: [win32]
 
-  '@rollup/rollup-win32-x64-gnu@4.71.1':
-    resolution: {integrity: sha512-1/uH2o6WnCEvlNDy58H1bxR6MCFECfBxKPTenBgnVoG5EhC15xjsRYiDri+lnZXdxLMNJ2pSEDH85tML5S9WAA==}
+  '@rollup/rollup-win32-x64-gnu@5.2.0':
+    resolution: {integrity: sha512-+HCgQB6df4nuOIoGThXrOWLB9ixBooml9BQemLuJsG2AHLioULXY5Hh4U0dOBIhlYf4ir/J/o78kDswcoGrLEA==}
     cpu: [x64]
     os: [win32]
 
@@ -3232,8 +3232,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@rollup/rollup-win32-x64-msvc@4.71.1':
-    resolution: {integrity: sha512-YYcodNoko0rmfbnCZIy5m9TXIHNy1c5AxtQBANLZqvUQCVY5EmV4rZNQes15IIk/xJg9ISV0FVie4IzdWTOe8Q==}
+  '@rollup/rollup-win32-x64-msvc@5.2.0':
+    resolution: {integrity: sha512-AhLtm8ushr7rGWCUdn0fxhsDqO9CQWHeiKG0psEWIXoutEQ3CnMoEc8nXALhnz/84mzuFPhYR/BaUFXWahGUkw==}
     cpu: [x64]
     os: [win32]
 
@@ -5209,9 +5209,9 @@ packages:
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
 
-  rollup@4.71.1:
-    resolution: {integrity: sha512-5Wu/klxqKQmw8Nm0fihfD8bLQjvHMxaqp1sfJlfWg1mMkKpHcvxeBte2r3Jl1H9Dedm+BheVRtF6Arfsy0+0AQ==}
-    engines: {node: '>=18.0.0', npm: '>=8.0.0'}
+  rollup@5.2.0:
+    resolution: {integrity: sha512-aTKdgyl4UjNwWs0s0Tf7z1mHmcfrFmug2FkJjBpwDfmX/eZlzD4q3TUE35IWRkSXTD86JKPPX10xFaTyN1FIsA==}
+    engines: {node: '>=22.22.0', npm: '>=10.9.3'}
     hasBin: true
 
   rsvp@3.6.2:
@@ -5961,7 +5961,7 @@ snapshots:
       '@jridgewell/gen-mapping': 0.3.13
       '@jridgewell/trace-mapping': 0.3.31
 
-  '@analogjs/vite-plugin-angular@3.2.0(@angular/build@22.3.2(@angular/compiler-cli@22.3.4(@angular/compiler@22.3.4)(typescript@6.0.3))(@angular/compiler@22.3.4)(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2))(@angular/platform-browser@22.3.4(@angular/common@22.3.4(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)))(@types/node@26.6.12)(jiti@2.7.0)(oxc-resolver@11.25.0)(postcss@8.5.35)(rollup@4.71.1)(supports-color@8.1.1)(tslib@2.9.1)(tsx@4.23.16)(typescript@6.0.3)(vitest@5.1.2(@types/node@26.6.12)(jsdom@31.3.0(@noble/hashes@1.8.2))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2)(tsx@4.23.16)(yaml@2.9.1)))(yaml@2.9.1))(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2)(tsx@4.23.16)(yaml@2.9.1))':
+  '@analogjs/vite-plugin-angular@3.2.0(@angular/build@22.3.2(@angular/compiler-cli@22.3.4(@angular/compiler@22.3.4)(typescript@6.0.3))(@angular/compiler@22.3.4)(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2))(@angular/platform-browser@22.3.4(@angular/common@22.3.4(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)))(@types/node@26.6.12)(jiti@2.7.0)(oxc-resolver@11.25.0)(postcss@8.5.35)(supports-color@8.1.1)(tslib@2.9.1)(tsx@4.23.16)(typescript@6.0.3)(vitest@5.1.2(@types/node@26.6.12)(jsdom@31.3.0(@noble/hashes@1.8.2))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2)(tsx@4.23.16)(yaml@2.9.1)))(yaml@2.9.1))(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2)(tsx@4.23.16)(yaml@2.9.1))':
     dependencies:
       es-toolkit: 1.54.0
       magic-string: 0.30.21
@@ -5971,15 +5971,15 @@ snapshots:
       rolldown: 1.5.1
       tinyglobby: 0.2.17
     optionalDependencies:
-      '@angular/build': 22.3.2(@angular/compiler-cli@22.3.4(@angular/compiler@22.3.4)(typescript@6.0.3))(@angular/compiler@22.3.4)(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2))(@angular/platform-browser@22.3.4(@angular/common@22.3.4(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)))(@types/node@26.6.12)(jiti@2.7.0)(oxc-resolver@11.25.0)(postcss@8.5.35)(rollup@4.71.1)(supports-color@8.1.1)(tslib@2.9.1)(tsx@4.23.16)(typescript@6.0.3)(vitest@5.1.2(@types/node@26.6.12)(jsdom@31.3.0(@noble/hashes@1.8.2))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2)(tsx@4.23.16)(yaml@2.9.1)))(yaml@2.9.1)
+      '@angular/build': 22.3.2(@angular/compiler-cli@22.3.4(@angular/compiler@22.3.4)(typescript@6.0.3))(@angular/compiler@22.3.4)(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2))(@angular/platform-browser@22.3.4(@angular/common@22.3.4(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)))(@types/node@26.6.12)(jiti@2.7.0)(oxc-resolver@11.25.0)(postcss@8.5.35)(supports-color@8.1.1)(tslib@2.9.1)(tsx@4.23.16)(typescript@6.0.3)(vitest@5.1.2(@types/node@26.6.12)(jsdom@31.3.0(@noble/hashes@1.8.2))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2)(tsx@4.23.16)(yaml@2.9.1)))(yaml@2.9.1)
       vite: 8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2)(tsx@4.23.16)(yaml@2.9.1)
     transitivePeerDependencies:
       - '@emnapi/core'
       - '@emnapi/runtime'
 
-  '@analogjs/vitest-angular@3.2.0(d7b1a97873ea2e0978d1fe72cbd5f6bd)':
+  '@analogjs/vitest-angular@3.2.0(f0f27e5f8010197425125ac9ba8a1541)':
     dependencies:
-      '@analogjs/vite-plugin-angular': 3.2.0(@angular/build@22.3.2(@angular/compiler-cli@22.3.4(@angular/compiler@22.3.4)(typescript@6.0.3))(@angular/compiler@22.3.4)(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2))(@angular/platform-browser@22.3.4(@angular/common@22.3.4(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)))(@types/node@26.6.12)(jiti@2.7.0)(oxc-resolver@11.25.0)(postcss@8.5.35)(rollup@4.71.1)(supports-color@8.1.1)(tslib@2.9.1)(tsx@4.23.16)(typescript@6.0.3)(vitest@5.1.2(@types/node@26.6.12)(jsdom@31.3.0(@noble/hashes@1.8.2))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2)(tsx@4.23.16)(yaml@2.9.1)))(yaml@2.9.1))(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2)(tsx@4.23.16)(yaml@2.9.1))
+      '@analogjs/vite-plugin-angular': 3.2.0(@angular/build@22.3.2(@angular/compiler-cli@22.3.4(@angular/compiler@22.3.4)(typescript@6.0.3))(@angular/compiler@22.3.4)(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2))(@angular/platform-browser@22.3.4(@angular/common@22.3.4(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)))(@types/node@26.6.12)(jiti@2.7.0)(oxc-resolver@11.25.0)(postcss@8.5.35)(supports-color@8.1.1)(tslib@2.9.1)(tsx@4.23.16)(typescript@6.0.3)(vitest@5.1.2(@types/node@26.6.12)(jsdom@31.3.0(@noble/hashes@1.8.2))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2)(tsx@4.23.16)(yaml@2.9.1)))(yaml@2.9.1))(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2)(tsx@4.23.16)(yaml@2.9.1))
       oxc-transform: 0.124.0(@emnapi/core@2.0.0-beta.3)(@emnapi/runtime@2.0.0-beta.3)
       vitest: 5.1.2(@types/node@26.6.12)(jsdom@31.3.0(@noble/hashes@1.8.2))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2)(tsx@4.23.16)(yaml@2.9.1))
     optionalDependencies:
@@ -6017,7 +6017,7 @@ snapshots:
     transitivePeerDependencies:
       - chokidar
 
-  '@angular/build@22.3.2(@angular/compiler-cli@22.3.4(@angular/compiler@22.3.4)(typescript@6.0.3))(@angular/compiler@22.3.4)(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2))(@angular/platform-browser@22.3.4(@angular/common@22.3.4(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)))(@types/node@26.6.12)(jiti@2.7.0)(oxc-resolver@11.25.0)(postcss@8.5.35)(rollup@4.71.1)(supports-color@8.1.1)(tslib@2.9.1)(tsx@4.23.16)(typescript@6.0.3)(vitest@5.1.2(@types/node@26.6.12)(jsdom@31.3.0(@noble/hashes@1.8.2))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2)(tsx@4.23.16)(yaml@2.9.1)))(yaml@2.9.1)':
+  '@angular/build@22.3.2(@angular/compiler-cli@22.3.4(@angular/compiler@22.3.4)(typescript@6.0.3))(@angular/compiler@22.3.4)(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2))(@angular/platform-browser@22.3.4(@angular/common@22.3.4(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2))(rxjs@7.8.2))(@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)))(@types/node@26.6.12)(jiti@2.7.0)(oxc-resolver@11.25.0)(postcss@8.5.35)(supports-color@8.1.1)(tslib@2.9.1)(tsx@4.23.16)(typescript@6.0.3)(vitest@5.1.2(@types/node@26.6.12)(jsdom@31.3.0(@noble/hashes@1.8.2))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2)(tsx@4.23.16)(yaml@2.9.1)))(yaml@2.9.1)':
     dependencies:
       '@ampproject/remapping': 2.3.0
       '@angular-devkit/architect': 0.2203.2(chokidar@6.0.0)
@@ -6057,7 +6057,6 @@ snapshots:
       '@oxc-parser/binding-wasm32-wasi': 0.158.0
       lmdb: 3.5.9
       postcss: 8.5.35
-      rollup: 4.71.1
       vitest: 5.1.2(@types/node@26.6.12)(jsdom@31.3.0(@noble/hashes@1.8.2))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(sass-embedded@1.108.2)(sass@1.108.2)(tsx@4.23.16)(yaml@2.9.1))
     transitivePeerDependencies:
       - '@types/node'
@@ -7706,106 +7705,106 @@ snapshots:
 
   '@rolldown/pluginutils@1.1.2': {}
 
-  '@rollup/rollup-android-arm-eabi@4.71.1':
+  '@rollup/rollup-android-arm-eabi@5.2.0':
     optional: true
 
-  '@rollup/rollup-android-arm64@4.71.1':
+  '@rollup/rollup-android-arm64@5.2.0':
     optional: true
 
-  '@rollup/rollup-android-x64@4.71.1':
+  '@rollup/rollup-android-x64@5.2.0':
     optional: true
 
   '@rollup/rollup-darwin-arm64@4.44.0':
     optional: true
 
-  '@rollup/rollup-darwin-arm64@4.71.1':
+  '@rollup/rollup-darwin-arm64@5.2.0':
     optional: true
 
   '@rollup/rollup-darwin-x64@4.44.0':
     optional: true
 
-  '@rollup/rollup-darwin-x64@4.71.1':
+  '@rollup/rollup-darwin-x64@5.2.0':
     optional: true
 
-  '@rollup/rollup-freebsd-arm64@4.71.1':
+  '@rollup/rollup-freebsd-arm64@5.2.0':
     optional: true
 
-  '@rollup/rollup-freebsd-x64@4.71.1':
+  '@rollup/rollup-freebsd-x64@5.2.0':
     optional: true
 
-  '@rollup/rollup-linux-arm-gnueabihf@4.71.1':
+  '@rollup/rollup-linux-arm-gnueabihf@5.2.0':
     optional: true
 
-  '@rollup/rollup-linux-arm-musleabihf@4.71.1':
+  '@rollup/rollup-linux-arm-musleabihf@5.2.0':
     optional: true
 
   '@rollup/rollup-linux-arm64-gnu@4.44.0':
     optional: true
 
-  '@rollup/rollup-linux-arm64-gnu@4.71.1':
+  '@rollup/rollup-linux-arm64-gnu@5.2.0':
     optional: true
 
   '@rollup/rollup-linux-arm64-musl@4.44.0':
     optional: true
 
-  '@rollup/rollup-linux-arm64-musl@4.71.1':
+  '@rollup/rollup-linux-arm64-musl@5.2.0':
     optional: true
 
-  '@rollup/rollup-linux-loong64-gnu@4.71.1':
+  '@rollup/rollup-linux-loong64-gnu@5.2.0':
     optional: true
 
-  '@rollup/rollup-linux-loong64-musl@4.71.1':
+  '@rollup/rollup-linux-loong64-musl@5.2.0':
     optional: true
 
-  '@rollup/rollup-linux-ppc64-gnu@4.71.1':
+  '@rollup/rollup-linux-ppc64-gnu@5.2.0':
     optional: true
 
-  '@rollup/rollup-linux-ppc64-musl@4.71.1':
+  '@rollup/rollup-linux-ppc64-musl@5.2.0':
     optional: true
 
-  '@rollup/rollup-linux-riscv64-gnu@4.71.1':
+  '@rollup/rollup-linux-riscv64-gnu@5.2.0':
     optional: true
 
-  '@rollup/rollup-linux-riscv64-musl@4.71.1':
+  '@rollup/rollup-linux-riscv64-musl@5.2.0':
     optional: true
 
-  '@rollup/rollup-linux-s390x-gnu@4.71.1':
+  '@rollup/rollup-linux-s390x-gnu@5.2.0':
     optional: true
 
   '@rollup/rollup-linux-x64-gnu@4.44.0':
     optional: true
 
-  '@rollup/rollup-linux-x64-gnu@4.71.1':
+  '@rollup/rollup-linux-x64-gnu@5.2.0':
     optional: true
 
   '@rollup/rollup-linux-x64-musl@4.44.0':
     optional: true
 
-  '@rollup/rollup-linux-x64-musl@4.71.1':
+  '@rollup/rollup-linux-x64-musl@5.2.0':
     optional: true
 
-  '@rollup/rollup-openbsd-x64@4.71.1':
+  '@rollup/rollup-openbsd-x64@5.2.0':
     optional: true
 
-  '@rollup/rollup-openharmony-arm64@4.71.1':
+  '@rollup/rollup-openharmony-arm64@5.2.0':
     optional: true
 
   '@rollup/rollup-win32-arm64-msvc@4.44.0':
     optional: true
 
-  '@rollup/rollup-win32-arm64-msvc@4.71.1':
+  '@rollup/rollup-win32-arm64-msvc@5.2.0':
     optional: true
 
-  '@rollup/rollup-win32-ia32-msvc@4.71.1':
+  '@rollup/rollup-win32-ia32-msvc@5.2.0':
     optional: true
 
-  '@rollup/rollup-win32-x64-gnu@4.71.1':
+  '@rollup/rollup-win32-x64-gnu@5.2.0':
     optional: true
 
   '@rollup/rollup-win32-x64-msvc@4.44.0':
     optional: true
 
-  '@rollup/rollup-win32-x64-msvc@4.71.1':
+  '@rollup/rollup-win32-x64-msvc@5.2.0':
     optional: true
 
   '@schematics/angular@22.3.2(chokidar@6.0.0)':
@@ -9838,37 +9837,34 @@ snapshots:
       '@rolldown/binding-win32-arm64-msvc': 1.5.1
       '@rolldown/binding-win32-x64-msvc': 1.5.1
 
-  rollup@4.71.1:
-    dependencies:
-      '@types/estree': 1.0.11
+  rollup@5.2.0:
     optionalDependencies:
-      '@rollup/rollup-android-arm-eabi': 4.71.1
-      '@rollup/rollup-android-arm64': 4.71.1
-      '@rollup/rollup-android-x64': 4.71.1
-      '@rollup/rollup-darwin-arm64': 4.71.1
-      '@rollup/rollup-darwin-x64': 4.71.1
-      '@rollup/rollup-freebsd-arm64': 4.71.1
-      '@rollup/rollup-freebsd-x64': 4.71.1
-      '@rollup/rollup-linux-arm-gnueabihf': 4.71.1
-      '@rollup/rollup-linux-arm-musleabihf': 4.71.1
-      '@rollup/rollup-linux-arm64-gnu': 4.71.1
-      '@rollup/rollup-linux-arm64-musl': 4.71.1
-      '@rollup/rollup-linux-loong64-gnu': 4.71.1
-      '@rollup/rollup-linux-loong64-musl': 4.71.1
-      '@rollup/rollup-linux-ppc64-gnu': 4.71.1
-      '@rollup/rollup-linux-ppc64-musl': 4.71.1
-      '@rollup/rollup-linux-riscv64-gnu': 4.71.1
-      '@rollup/rollup-linux-riscv64-musl': 4.71.1
-      '@rollup/rollup-linux-s390x-gnu': 4.71.1
-      '@rollup/rollup-linux-x64-gnu': 4.71.1
-      '@rollup/rollup-linux-x64-musl': 4.71.1
-      '@rollup/rollup-openbsd-x64': 4.71.1
-      '@rollup/rollup-openharmony-arm64': 4.71.1
-      '@rollup/rollup-win32-arm64-msvc': 4.71.1
-      '@rollup/rollup-win32-ia32-msvc': 4.71.1
-      '@rollup/rollup-win32-x64-gnu': 4.71.1
-      '@rollup/rollup-win32-x64-msvc': 4.71.1
-      fsevents: 2.3.3
+      '@rollup/rollup-android-arm-eabi': 5.2.0
+      '@rollup/rollup-android-arm64': 5.2.0
+      '@rollup/rollup-android-x64': 5.2.0
+      '@rollup/rollup-darwin-arm64': 5.2.0
+      '@rollup/rollup-darwin-x64': 5.2.0
+      '@rollup/rollup-freebsd-arm64': 5.2.0
+      '@rollup/rollup-freebsd-x64': 5.2.0
+      '@rollup/rollup-linux-arm-gnueabihf': 5.2.0
+      '@rollup/rollup-linux-arm-musleabihf': 5.2.0
+      '@rollup/rollup-linux-arm64-gnu': 5.2.0
+      '@rollup/rollup-linux-arm64-musl': 5.2.0
+      '@rollup/rollup-linux-loong64-gnu': 5.2.0
+      '@rollup/rollup-linux-loong64-musl': 5.2.0
+      '@rollup/rollup-linux-ppc64-gnu': 5.2.0
+      '@rollup/rollup-linux-ppc64-musl': 5.2.0
+      '@rollup/rollup-linux-riscv64-gnu': 5.2.0
+      '@rollup/rollup-linux-riscv64-musl': 5.2.0
+      '@rollup/rollup-linux-s390x-gnu': 5.2.0
+      '@rollup/rollup-linux-x64-gnu': 5.2.0
+      '@rollup/rollup-linux-x64-musl': 5.2.0
+      '@rollup/rollup-openbsd-x64': 5.2.0
+      '@rollup/rollup-openharmony-arm64': 5.2.0
+      '@rollup/rollup-win32-arm64-msvc': 5.2.0
+      '@rollup/rollup-win32-ia32-msvc': 5.2.0
+      '@rollup/rollup-win32-x64-gnu': 5.2.0
+      '@rollup/rollup-win32-x64-msvc': 5.2.0
 
   rsvp@3.6.2: {}
 
